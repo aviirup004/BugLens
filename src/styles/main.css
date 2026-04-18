@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@layer base {
+    body {
+        @apply bg-slate-50 text-slate-900 overflow-hidden dark:bg-[#0f111a] dark:text-slate-100;
+    }
+}
+
+.font-headline {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.glass-panel {
+    background: rgba(23, 26, 29, 0.7);
+    backdrop-filter: blur(20px);
+}
+
+/* Custom Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #46484b;
+    border-radius: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #81ecff;
+}
+
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #46484b transparent;
+}
